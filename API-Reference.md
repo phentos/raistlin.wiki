@@ -1,6 +1,7 @@
 # Task: crossposting
 ## Inputs
-[Modal](https://discordpy.readthedocs.io/en/stable/interactions/api.html?highlight=modal#discord.ui.Modal)
+- Use a [Modal](https://discordpy.readthedocs.io/en/stable/interactions/api.html?highlight=modal#discord.ui.Modal) to get `<details>`
+- Create a private thread to gather image and allow preview/edits?
 
 ## Outputs
 ### Event, [`scheduled_event`](https://discordpy.readthedocs.io/en/stable/api.html?highlight=event#discord.Guild.create_scheduled_event)
