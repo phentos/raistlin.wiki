@@ -6,7 +6,7 @@
 |||
 |-:|:-:|
 |Event|[`scheduled_event`](https://discordpy.readthedocs.io/en/stable/api.html?highlight=event#discord.Guild.create_scheduled_event)|
-|Forum||
+|Forum|[`Threads`?](https://discordpy.readthedocs.io/en/stable/api.html?highlight=event#threads)|
 |Announcement||
 
 # Task: thread activity reporting
