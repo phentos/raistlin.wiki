@@ -1,3 +1,8 @@
+# Resources
+- `discord.py` [readthedocs](https://discordpy.readthedocs.io/)
+- Examples on Rapptz' [discord.py repo](https://github.com/Rapptz/discord.py)
+- General guide on [pythondiscord.com](https://www.pythondiscord.com/pages/guides/python-guides/discordpy/)
+
 # Task: crossposting
 ## Inputs
 - Use a [Modal](https://discordpy.readthedocs.io/en/stable/interactions/api.html?highlight=modal#discord.ui.Modal) to get `<details>`
