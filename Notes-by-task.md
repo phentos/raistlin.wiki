@@ -1,7 +1,7 @@
 # Crossposting
 ## Inputs
 - Use a [Modal](https://discordpy.readthedocs.io/en/stable/interactions/api.html?highlight=modal#discord.ui.Modal) to get textual details
-- Use [View](https://discordpy.readthedocs.io/en/stable/interactions/api.html?highlight=discord%20textstyle#select)s to get date/time, roles to ping
+- Use [Views](https://discordpy.readthedocs.io/en/stable/interactions/api.html?highlight=discord%20textstyle#select) to get date/time, roles to ping
 - ?How to enable edits?
 
 ## Outputs
